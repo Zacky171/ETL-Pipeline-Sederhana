@@ -1,0 +1,25 @@
+# Web Scraping
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+
+# Data Processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Google Sheets API
+gspread>=5.12.0
+google-auth>=2.23.0
+google-auth-oauthlib>=0.8.0
+
+# PostgreSQL
+psycopg2-binary>=2.9.9
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
+requests-mock>=1.11.0
+
+# Utilities
+python-dotenv>=1.0.0
+

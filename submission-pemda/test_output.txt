@@ -1,0 +1,23 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.5, pytest-9.0.2, pluggy-1.6.0 -- C:\Users\ZACKY\AppData\Local\Programs\Python\Python312\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\ZACKY\Desktop\submission-pemda
+configfile: pytest.ini
+plugins: cov-7.0.0
+collecting ... collected 13 items
+
+tests/test_extract.py::TestScrapePage::test_scrape_page_returns_list PASSED [  7%]
+tests/test_extract.py::TestScrapePage::test_scrape_page_handles_invalid_url PASSED [ 15%]
+tests/test_extract.py::TestScrapeAllPages::test_scrape_all_pages_returns_list PASSED [ 23%]
+tests/test_extract.py::TestScrapeAllPages::test_scrape_all_pages_with_limit PASSED [ 30%]
+tests/test_extract.py::TestScrapeMain::test_scrape_main_returns_dataframe PASSED [ 38%]
+tests/test_extract.py::TestScrapeMain::test_scrape_main_columns PASSED   [ 46%]
+tests/test_extract.py::TestGetSampleData::test_get_sample_data_returns_dataframe PASSED [ 53%]
+tests/test_extract.py::TestGetSampleData::test_get_sample_data_has_correct_columns PASSED [ 61%]
+tests/test_extract.py::TestGetSampleData::test_get_sample_data_row_count PASSED [ 69%]
+tests/test_extract.py::TestGetSampleData::test_get_sample_data_has_timestamp PASSED [ 76%]
+tests/test_extract.py::TestDataQuality::test_sample_data_no_null_title PASSED [ 84%]
+tests/test_extract.py::TestDataQuality::test_sample_data_no_null_price PASSED [ 92%]
+tests/test_extract.py::TestDataQuality::test_sample_data_no_null_gender PASSED [100%]
+
+======================= 13 passed in 173.17s (0:02:53) ========================

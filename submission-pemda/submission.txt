@@ -1,0 +1,22 @@
+# Menjalankan skrip ETL Pipeline
+python main.py
+
+# Menjalankan unit test pada folder tests
+# Catatan: Pastikan Python tersedia di PATH sistem
+python -m pytest tests
+
+# Atau menggunakan py launcher (Windows)
+py -m pytest tests
+
+# Menjalankan test coverage pada folder tests
+coverage run -m pytest tests
+
+# Catatan Tambahan untuk Unit Test:
+# - Jika menggunakan virtual environment, pastikan sudah diaktifkan
+# - Unit test memerlukan library: pytest, pandas, numpy
+# - Untuk Google Sheets dan PostgreSQL test, tidak memerlukan kredensial sebenarnya
+#   karena test menggunakan mock atau hanya menguji error handling
+
+# Url Google Sheets:
+https://docs.google.com/spreadsheets/d/1EXAMPLE_SPREADSHEET_ID/edit
+
